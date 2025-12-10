@@ -9,7 +9,7 @@ const LanguageContext = createContext<{
 }>({
   language: 'am',
   setLanguage: () => {},
-  t: translations.am,
+  t: translations.am, 
 })
 
 export function LanguageProvider({ children }: { children: ReactNode }) {

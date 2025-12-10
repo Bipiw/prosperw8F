@@ -173,6 +173,7 @@ export const translations = {
       political: {
         name: "የፖለቲካ ጉዳዮች ኃላፊ",
         title: "የየካ ክ/ከተማ ወረዳ 8 የፖለቲካ ጉዳዮች ኃላፊ",
+        phone: "+251923347095",
       },
       youngMen: {
         name: "ወጣት አንድነት አሰፋ",
@@ -182,6 +183,7 @@ export const translations = {
       women: {
         name: "ወ/ሮ እንያት መኳንንት",
         title: "የየካ ክ/ከተማ ወረዳ 8 ሴቶች ክንፍ ሰብሳቢ",
+        phone: "+251923347095",
       },
       organization: {
         name: "ወ/ሪት ጫልቱ ካሳሁን",
@@ -191,6 +193,7 @@ export const translations = {
       media: {
         name: "አቶ ታሪኩ ግርማ",
         title: "የሚዲያ ዘርፍ ኃላፊ",
+        phone: "+251983184749",
         motto: "ጠንካራ የሚዲያ ለጠንካራ ፓርቲ",
       },
       inspection: {
